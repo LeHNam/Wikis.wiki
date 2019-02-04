@@ -1,6 +1,6 @@
 # Lý do tại sao sử dụng Docker Toolbox ?
 
-Vào 1 ngày đẹp trời , anh Leader nói với mình rằng cty cấp cho mình 1 cái laptop mới , với cấu hình xin hơn cái cũ rất nhiều . Hí hửng xách lap mới về , Nhưng đến lúc setup docker trên windown để bắt đầu làm việc thì hỡi ôi , Docker CE không thể hoạt động trên laptop mới của mình .
+Vào 1 ngày đẹp trời , anh Leader nói rằng cty cấp cho mình 1 cái laptop mới , với cấu hình xin hơn cái cũ rất nhiều . Hí hửng xách lap mới về , Nhưng đến lúc setup docker trên windown để bắt đầu làm việc thì hỡi ôi , Docker CE không thể hoạt động trên laptop mới của mình .
 
 Nguyên nhân : 
    Hdh của Laptop cũ là win 10 Pro,
