@@ -10,7 +10,9 @@ Docker CE (Docker for Windows) chỉ hoạt động trên Windows 10 Pro hoặc
 
 Sau khi làm đủ trò mà ko dc (Vd : thử nâng cấp win home lên pro). Cùng đường bí lối , cuối cùng mình biết tới Docker Toolbox .
 
-Về khái niệm thì mình thấy docker toolbox ko khác docker ce là mấy . Cũng setup để sử dụng docker trên môi trường windown . 
+Về khái niệm thì mình thấy docker toolbox ko khác docker ce là mấy :
+
+Cũng setup để sử dụng docker trên môi trường windown . 
 Nhưng docker-ce sử dụng Hyper V . Còn docker toolbox sử dụng VirtualBox làm máy ảo .
 
 Cảm nhận cá nhân thì docker-ce thân thiện với người dùng hơn .
