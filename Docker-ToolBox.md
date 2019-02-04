@@ -5,21 +5,24 @@ Vào 1 ngày đẹp trời , anh Leader nói rằng cty cấp cho mình 1
 Nguyên nhân : 
    Hdh của Laptop cũ là win 10 Pro,
    Hdh của Laptop mới là win 10 Home .
-
 Docker CE (Docker for Windows) chỉ hoạt động trên Windows 10 Pro hoặc Enterprise với công nghệ (Hyper-V) . Các version thấp hơn sẽ ko support .
 
 Sau khi làm đủ trò mà ko dc (Vd : thử nâng cấp win home lên pro). Cùng đường bí lối , cuối cùng mình biết tới Docker Toolbox .
 
 Về khái niệm thì mình thấy docker toolbox ko khác docker ce là mấy :
-
 Cũng setup để sử dụng docker trên môi trường windown . 
 Nhưng docker-ce sử dụng Hyper V . Còn docker toolbox sử dụng VirtualBox làm máy ảo .
 
 Cảm nhận cá nhân thì docker-ce thân thiện với người dùng hơn .
 Docker toolbox vẫn có 1 số hạn chế nhất định , phải setup lại mới có thể sử dụng dc .(Ex: Share Folder , Localhost ... )
 
+# Cài đặt: 
 
+* Tải và cài đặt phần mềm Docker: https://docs.docker.com/toolbox/toolbox_install_windows/#next-steps
+* Sau khi cài đặt Docker xong sẽ hiện ra  2 ứng dụng: Docker Quickstart Terminal (dùng lệnh) và Kitematic(dùng giao diện). Ở phạm vi bài viết này mình dùng Docker Quickstrart Terminal.
+* Mở Docker Quickstart Terminal ở lần đầu tiên thì Docker sẽ tạo 1 máy áo ở Virtualbox với tên default (chú ý: đừng xóa nó đi nhé). Đồng thời IP public là 192.168.99.100 (nhớ IP này nhé) nó sẽ thay thế domain : localhost thường dùng . Docker toolbox ko thể sử dụng file host để chỉnh lại domain tới local .
 
+# Share Host: 
 
 
 
