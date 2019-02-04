@@ -1,0 +1,23 @@
+# Lý do tại sao sử dụng Docker Toolbox ?
+
+Vào 1 ngày đẹp trời , anh Leader nói với mình rằng cty cấp cho mình 1 cái laptop mới , với cấu hình xin hơn cái cũ rất nhiều . Hí hửng xách lap mới về , Nhưng đến lúc setup docker trên windown để bắt đầu làm việc thì hỡi ôi , Docker CE không thể hoạt động trên laptop mới của mình .
+
+Nguyên nhân : 
+   Hdh của Laptop cũ là win 10 Pro,
+   Hdh của Laptop mới là win 10 Home .
+
+Docker CE (Docker for Windows) chỉ hoạt động trên Windows 10 Pro hoặc Enterprise với công nghệ (Hyper-V) . Các version thấp hơn sẽ ko support .
+
+Sau khi làm đủ trò mà ko dc (Vd : thử nâng cấp win home lên pro). Cùng đường bí lối , cuối cùng mình biết tới Docker Toolbox .
+
+Về khái niệm thì mình thấy docker toolbox ko khác docker ce là mấy . Cũng setup để sử dụng docker trên môi trường windown . 
+Nhưng docker-ce sử dụng Hyper V . Còn docker toolbox sử dụng VirtualBox làm máy ảo .
+
+Cảm nhận cá nhân thì docker-ce thân thiện với người dùng hơn .
+Docker toolbox vẫn có 1 số hạn chế nhất định , phải setup lại mới có thể sử dụng dc .(Ex: Share Folder , Localhost ... )
+
+
+
+
+
+
