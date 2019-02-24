@@ -29,5 +29,7 @@ Nên nay mình recommend cách merge nhiều commit thành 1 commit duy nhâ
 
 ![image](https://user-images.githubusercontent.com/38838516/52628592-934c8000-2eea-11e9-80ee-fd84da0613d3.png)
 
+Ps : Khi merge ngược lại vào master 
+git merge -no-ff nam_branch
 
 
