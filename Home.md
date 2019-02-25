@@ -9,7 +9,7 @@ Asto Framework là 1 Framework do công ty tự build . Áp dụng MVC, PDO v
 
 ### Folder htdocs 
 
-Thư mục htdocs chứa file index.php, đó là điểm mấu chốt cho tất cả các request vào ứng dụng của. Ngoài ra nó còn chứa một số tài nguyên như ảnh, JavaScript, và CSS.
+Thư mục htdocs chứa file index.php, đó là điểm mấu chốt cho tất cả các request vào ứng dụng . Ngoài ra nó còn chứa một số tài nguyên như ảnh, JavaScript, và CSS.
 
 
 ### Folder Config
