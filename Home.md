@@ -30,7 +30,7 @@ DbConfig::$DB_MASTERS cho biết những table nào sẽ luôn select trên m
 
 - config/mackerel-config : Chứa các file setup của Mackerel ( Research Mackerel )
 
-- config/media/media_action_config.xml : Factory của các Media Action . Dựa vào mediaToken để biết sử dụng Action nào
+- config/media/media_action_config.xml : Factory của logic LoadRecommend . Dựa vào mediaToken để biết sử dụng Action nào
 
 ### Folder modules
 
