@@ -36,7 +36,23 @@ DbConfig::$DB_MASTERS cho biết những table nào sẽ luôn select trên m
 
 ![image](https://user-images.githubusercontent.com/38838516/53338960-52238980-3948-11e9-88e6-e3a9a9e3e0b3.png)
 
- 
+ - Folder action : controller , xử lý logic ở đây, khi load 1 page nó sẽ vào file trong folder này . 
+ - Folder batch : controller nhưng dành cho các job backround
+ - Folder common : Các function until sử dụng chung cho Project
+ - Folder models : Folder làm việc với DB , Tên file ({table_name}Table , vd : MediaTable ) . Có thể có 1 số function validate cho những field liên quan tới table đó .
+ - Folder service : Chứa những logic dùng chung .
+ - ConstantsModel : Chứa các constants dc define trong project
+
+### Folder test 
+
+Là nơi viết Php Unit Test
+
+### Folder view
+- Tầng view , chủ yếu là html và smarty . Cấu trúc folder này có thể tương ứng với module/action. 
+
+### Folder Khác 
+
+- Các Folder khác chủ yếu là source của hệ thống , ko sửa nhiều nên có thể đề cập sau .
 
 
 
