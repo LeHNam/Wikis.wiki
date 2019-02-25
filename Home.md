@@ -34,7 +34,7 @@ DbConfig::$DB_MASTERS cho biết những table nào sẽ luôn select trên m
 
 ### Folder modules
 
-
+![image](https://user-images.githubusercontent.com/38838516/53338960-52238980-3948-11e9-88e6-e3a9a9e3e0b3.png)
 
  
 
