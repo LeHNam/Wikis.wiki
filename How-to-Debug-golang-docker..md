@@ -14,7 +14,7 @@
       ```- SYS_PTRACE```
 
 ![image](https://user-images.githubusercontent.com/38838516/113408320-5816af00-93d9-11eb-90ad-4f2ee47dabcd.png)
-
+4- Run docker-compose up and click debug button
 3- Setup in goland
 ![image](https://user-images.githubusercontent.com/38838516/113408365-7086c980-93d9-11eb-9a5c-cffd723f0744.png)
 
